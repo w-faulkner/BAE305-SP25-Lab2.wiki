@@ -1,10 +1,10 @@
 # Lab 2- For Good Measure: Basic Circuits
 ***
 ### By: Will Faulkner and Lauren Lanham
-### February 3rd 2025
+### February 10th 2025
 ***
 ## Summary
-In this lab, 
+In this lab, we created a series circuit by soldering a protoboard and a parallel circuit on the breadboard. We measured the voltages and currents in both circuits. The measurements were used to verify Kirchhoff's voltage and current law. Then, we applied Thevenin's and superposition to the parallel circuit. Using circuit analysis, we calculated R(th),I(n), and V(th). Lastly, we compared the calculated value to the measure value. This allowed us to verify that superposition and Thevenin's theorems are valid. 
 
 ## Materials
 * Four Resistors of varying resistance
