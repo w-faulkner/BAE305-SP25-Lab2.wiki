@@ -25,9 +25,20 @@ In this lab, we created a series circuit by soldering a protoboard and a paralle
 
 
 ## Test Results
+### Resistors Verified Values
+|Resistance| Tolerance| Measure Value| Acceptable|
+|---|---|---|---|
+|1000 K-Ohm|5% |985 Ohm| Yes| 
+|2.2 K-Ohm| 5%| 2.172 K-Ohm| Yes|
+|2.2 K-Ohm| 5%| 2.173 K-Ohm| Yes|
+|5.1 K-Ohm| 5%|4.995 K-Ohm| Yes| 
+|4.7 K-Ohm| 5%|4.665 K-Ohm| Yes|
+|6.8 K-Ohm| 5%|6.7 K-Ohm | Yes|
+|15 K-Ohm| 5%|14.71 K-Ohm| Yes|
+|220 K-Ohm| 5%|218.6 K-Ohm| Yes|
 
 
-## Discussions
+# Discussions
 ### Test 1 Results Discussion
 
 
