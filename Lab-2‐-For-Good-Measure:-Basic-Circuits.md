@@ -4,7 +4,7 @@
 ### February 10th 2025
 ***
 ## Summary
-In this lab, we created a series circuit by soldering a protoboard and a parallel circuit on the breadboard. We measured the voltages and currents in both circuits. The measurements were used to verify Kirchhoff's voltage and current law. Then, we applied Thevenin's and superposition to the parallel circuit. Using circuit analysis, we calculated R(th),I(n), and V(th). Lastly, we compared the calculated value to the measure value. This allowed us to verify that superposition and Thevenin's theorems are valid. 
+&nbsp;&nbsp;&nbsp;&nbsp; In this lab, we created a series circuit by soldering a protoboard and a parallel circuit on the breadboard. We measured the voltages and currents in both circuits. The measurements were used to verify Kirchhoff's voltage and current law. Then, we applied Thevenin's and superposition to the parallel circuit. Using circuit analysis, we calculated R(th),I(n), and V(th). Lastly, we compared the calculated value to the measure value. This allowed us to verify that superposition and Thevenin's theorems are valid. 
 
 ## Materials
 * A Digital Multimeter
@@ -22,9 +22,12 @@ In this lab, we created a series circuit by soldering a protoboard and a paralle
 
 
 ## Test Procedures
+
+<figure>
 <p align="left">
-<img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Series.jpg" alt="An schematic of a series circuit" width="300" height="300">
-// <em>Figure XXXXX A schematic used to illustrate for Part 1 how we measured the voltage dropacross each resistor".</em>
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Series.jpg" width="300" height="300"
+alt="An schematic of a series circuit">
+<figcaption> Figure 1XXX. A schematic used to illustrate <br\> for Part 1 how we measured the voltage <br\> across each resistor.</figcaption>
 <p>
 
 
