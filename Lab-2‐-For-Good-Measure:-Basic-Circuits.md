@@ -22,6 +22,11 @@ In this lab, we created a series circuit by soldering a protoboard and a paralle
 
 
 ## Test Procedures
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Picture1-1.jpg" alt="An schematic of a series circuit" width="300" height="300">
+<p>
+<em>Figure XXXXX A schematic used to illustrate for Part 1 how we measured the voltage drop across each resistor.</em>
+<p>
 
 
 ## Test Results
