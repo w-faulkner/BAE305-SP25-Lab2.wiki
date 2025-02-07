@@ -4,7 +4,7 @@
 ### February 10th 2025
 ***
 ## Summary
-&nbsp;&nbsp;&nbsp;&nbsp; In this lab, we created a series circuit by soldering a protoboard and a parallel circuit on the breadboard. We measured the voltages and currents in both circuits. The measurements were used to verify Kirchhoff's voltage and current law. Then, we applied Thevenin's and superposition to the parallel circuit. Using circuit analysis, we calculated R(th),I(n), and V(th). Lastly, we compared the calculated value to the measure value. This allowed us to verify that superposition and Thevenin's theorems are valid. 
+&nbsp;&nbsp;&nbsp;&nbsp; In this lab, we created a series circuit by soldering a protoboard and a parallel circuit on the breadboard. We measured the voltages and currents in both circuits. The measurements were used to verify Kirchhoff's voltage and current law. Then, we applied Thevenin's superposition to the parallel circuit. Using circuit analysis, we calculated Thevenin Resistance, Thevenin Voltage, and Norton Current. Lastly, we compared the calculated value to the measured value. This allowed us to verify that superposition and Thevenin's theorems are valid. 
 
 ## Materials
 * A Digital Multimeter
@@ -43,8 +43,12 @@ alt="An schematic of a series circuit">
 |6.8 K-Ohm| 5%|6.7 K-Ohm | Yes|
 |15 K-Ohm| 5%|14.71 K-Ohm| Yes|
 |220 K-Ohm| 5%|218.6 K-Ohm| Yes|
-
-
+### Series Circuit Voltage Across Resistors and Overall Current
+|Voltage Across..|Volatge|Current|
+|---|---|---|
+|V<sub>R1</sub>| 1.21 Volts|1.24 mA|
+|V<sub>R2</sub>| 2.67 Volts|1.24 mA|
+|V<sub>R3</sub>| 6.13 Volts|1.24 mA|
 # Discussions
 ### Test 1 Results Discussion
 
