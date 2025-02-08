@@ -102,7 +102,7 @@ I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 ### Series Circuit Discussion
 
 
-### Analyzing A Parallel Circuit
+### Analyzing A Parallel Circuit Discussion
 
 
 ## Conclusion 
