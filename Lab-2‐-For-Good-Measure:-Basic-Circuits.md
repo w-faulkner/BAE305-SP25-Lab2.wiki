@@ -87,7 +87,7 @@ alt="A schematic of a parallel circuit">
 |V<sub>R3</sub>| 6.13 Volts|1.24 mA|
 
 <p align="left">
-<caption> <h6> Table 2. The voltage and current measured across<br\>the load resistor (R<sub>5</sub>)
+<caption> <h6> Table 2. The voltage and current measured across<br\>the load resistor (R<sub>5</sub>).
 </p>
 
 | | Measured
@@ -96,7 +96,7 @@ alt="A schematic of a parallel circuit">
 I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 
 <p align="left">
-<caption> <h6> Table 4. A table of current comparisons
+<caption> <h6> Table 4. A table of current comparisons for the parallel circuit<br\>(Figure 5) when the load is removed.
 </p>
 
 |Current|Measured Current| Calculated Current
@@ -106,7 +106,7 @@ I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 |I<sub>3</sub> (I<sub>R4</sub>)|0.06 mA| 0.0443 mA
 
 <p align="left">
-<caption> <h6> Table 5. A table of voltage comparisons
+<caption> <h6> Table 5. A table of voltage comparisons for the parallel circuit (Figure 5) when<br\>the load is removed.
 </p>
 
 |Voltage|Measured Magnitude| Calculated Voltages
@@ -117,7 +117,7 @@ I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 |V<sub>4</sub> (same as V<sub>5</sub>)| 9.70 Volts|9.683 Volts 
 
 <p align="left">
-<caption> <h6> Table 6. Thevenin-Norton Equivalents
+<caption> <h6> Table 6. Thevenin-Norton Calculated Equivalents
 </p>
 
 ||Calculated
