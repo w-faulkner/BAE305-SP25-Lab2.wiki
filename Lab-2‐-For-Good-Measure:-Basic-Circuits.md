@@ -42,7 +42,7 @@ alt="A picture of a series circuit">
 
 <figure>
 <p align="left">
-<img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Parallel%20w%20load.jpg" width="600" height="300"
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Parallel%20w%20load.jpg" width="500" height="300"
 alt="A schematic of a series circuit">
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/ParallelCircuit.jpg" width="300" height="300"
 alt="A schematic of a series circuit">
