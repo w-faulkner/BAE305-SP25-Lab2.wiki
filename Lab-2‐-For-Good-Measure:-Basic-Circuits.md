@@ -99,15 +99,10 @@ I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 |V<sub>L</sub>| 3.554 Volts
 |I<sub>L</sub>|1.630 mA
 # Discussions
-### Test 1 Results Discussion
+### Series Circuit Discussion
 
 
-### Test 2 Results Discussion
-
-
-### Test 3 Results Discussion
-
-### Test 4 Results Discussion
+### Analyzing A Parallel Circuit
 
 
 ## Conclusion 
