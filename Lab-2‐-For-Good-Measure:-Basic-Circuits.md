@@ -35,6 +35,24 @@ alt="A schematic of a series circuit">
 </figure>
 </p>
 
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Series.jpg" width="300" height="300"
+alt="A schematic of a series circuit">
+<figcaption> <h6> Figure 1XXX. A schematic used to illustrate for<br\>Part 1 how we measured the voltage across<br\> each resistor.</figcaption>
+</figure>
+</p>
+
+
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Series.jpg" width="300" height="300"
+alt="A schematic of a series circuit">
+<figcaption> <h6> Figure 1XXX. A schematic used to illustrate for<br\>Part 1 how we measured the voltage across<br\> each resistor.</figcaption>
+</figure>
+</p>
+
+
 ## Test Results
 <p align="left">
 <caption> <h6> Table XXX. A table showing that the resistors we used or this lab were<br\>acceptable resistances across each resistor.</caption>
