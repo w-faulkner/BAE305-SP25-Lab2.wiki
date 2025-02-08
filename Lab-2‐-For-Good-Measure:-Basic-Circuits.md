@@ -17,16 +17,16 @@
 * Resistors: 1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ
 
 ## Assembly Procedure
-
+&nbsp;&nbsp;&nbsp;&nbsp; For this lab, two setups were needed. For the first part of the lab, we were analyzing a series circuit that was soldered to a Solder Protoboard. Using a soldering iron, the resistors and wires were soldered to the Protoboard to create the circuit seen in Figure 1. When using the soldering iron special precautions need to be taken. Always wear safety glasses and do not touch anywhere metal on the soldering iron. The iron needs to be heated to around 700 degrees Fahrenheit. The iron will be very hot and will burn you in an instant if you are not careful. In the second part of the lab, you are creating a parallel circuit based on the schematic in Figure 2. This parallel circuit is easier and safer to assemble. Since this will be assembled on a prototyping breadboard, no soldering will be necessary. Ensure that each resistor is in the proper place. In a breadboard like the ones seen in Figure 1 and Figure 2, each breadboard has rows marked with numbers and columns marked with letters. Voltage and current travel through rows but not up or down columns. For example, in our final series circuit seen in Figure 1, you will notice there are two resistor legs always in the same row to allow the voltage and current to flow through each resistor thus creating a closed circuit when we hook our power and ground leads from the D.C. Power Supply.
 ## Test Equipment
 * Fluke 87 V True RMS Multimeter
 * D.C. Power Supply
 ## Test Procedures
 &nbsp;&nbsp;&nbsp;&nbsp; To start this lab, we measured the resistance of the resistors using the multimeter. We did this for two reasons. We wanted to verify that the resistors are within the tolerance before we use them in the circuits. In addition, also this gave us a more accurate value to use in calculations, which reduced some of the systematic errors in our data. 
 
-&nbsp;&nbsp;&nbsp;&nbsp; The first circuit we built was a series circuit using the solder protoboard. It is important that we were able to solder safely and correctly. We first started with soldering a red wire that would allow us to connect power to the circuit. Then, we soldered the resistors in series, FIGURE XXX. Lastly, we soldered a black wire into the board. The black wire will be where our ground is connected. Next, we set the DC power supply to 10V and connected it to the series circuit that we had created. Our assembled circuit can be found in FIGURE XXXX. We then used the multimeter to measure the voltage drop across each resistor. To measure the voltage drop, we need to position the multimeter in parallel with the resistor. To do this we attached the power to one side of the resistor and ground on the other side. For example, if you reference FIGURE XXX, if we wanted to measure the voltage drop across R1, we would place the positive lead at position 1 and the negative lead at place 2. More explanation about voltage drops can be found in the Series Circuit Discussion section. We did this for each resistor and recorded the data TABLE XXXX. The last thing we did with the series circuit was measure the current. To measure the current, we opened the circuit and placed the multimeter in series with the rest of the circuit FIGURE XXX. Since this is a simple series circuit, the current through all components will not change. More information on this can be found in the Series Circuit Discussion
+&nbsp;&nbsp;&nbsp;&nbsp; The first circuit we built was a series circuit using the solder protoboard. It is important that we were able to solder safely and correctly. We first started with soldering a red wire that would allow us to connect power to the circuit. Then, we soldered the resistors in series. Lastly, we soldered a black wire into the board. The black wire will be where our ground is connected. Next, we set the DC power supply to 10V and connected it to the series circuit that we had created. The circuit diagram and our assembled circuit can be found in Figure 1. We then used the multimeter to measure the voltage drop across each resistor. To measure the voltage drop, we needed to position the multimeter in parallel with the resistor. To do this we attached the power to one side of the resistor and ground on the other side. For example, if you reference Figure 1, if we wanted to measure the voltage drop across R<sub>1</sub>, we would place the positive lead at place 1 and the negative lead at place 2. More explanation about voltage drops can be found in the Series Circuit Discussion section. We did this for each resistor and recorded the data in Table 2. The last thing we did with the series circuit was measure the current. To measure the current, we opened the circuit and placed the multimeter in series with the rest of the circuit. Since this is a simple series circuit, the current through all components will not change. More information on this can be found in the Series Circuit Discussion
 
-&nbsp;&nbsp;&nbsp;&nbsp; The second part of the lab required us to build a parallel circuit FIGURE XX. Once we built the circuit on the prototyping breadboard, we connected the DC power supply and set it to 12V. This parallel circuit features a load resistor, R<sub>5</sub>, that we wanted to analyze to get an understanding of how Thevenin and Norton equivalent circuits work. Therefore, we first measured the voltage and current across R5, using the same techniques as in the series circuit, TABLE XX. We then removed R<sub>5</sub> from the circuit figure XX. With the new circuit, we measured the current and voltage through all of the resistors. We recorded the current measurements in TABLE XX and the voltage measurement in TABLE XX. Lastly, we calculated the Thevenin voltage (V<sub>TH</SUB>), resistance (R<sub>TH</sub>, Norton current (I<sub>N</sub>), load voltage (V<sub>L</sub>), and load current (I<sub>L</sub>) using the measured values for the resistors. The results can be found in TABLE XXXX.
+&nbsp;&nbsp;&nbsp;&nbsp; The second part of the lab required us to build a parallel circuit as seen in Figure 2. Once we built the circuit on the prototyping breadboard, we connected the DC power supply and set it to 12V. This parallel circuit features a load resistor, R<sub>5</sub>, that we wanted to analyze to get an understanding of how Thevenin and Norton equivalent circuits work. Therefore, we first measured the voltage and current across R5, using the same techniques as in the series circuit, Table 3. We then removed R<sub>5</sub> from the circuit as seen in Figure 3. With this new circuit, we measured the current and voltage through all of the resistors. We recorded the current measurements in Table 4 and the voltage measurement in Table 5. Lastly, we calculated the Thevenin voltage (V<sub>TH</SUB>), resistance (R<sub>TH</sub>, Norton current (I<sub>N</sub>), load voltage (V<sub>L</sub>), and load current (I<sub>L</sub>) using the measured values for the resistors. The results can be found in Table 6.
 
 <figure>
 <p align="left">
@@ -34,7 +34,7 @@
 alt="A schematic of a series circuit">
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/SeriesCircuit.jpg" width="300" height="300"
 alt="A picture of a series circuit">
-<figcaption> <h6> Figure 1. A schematic (left) that was used to create our series circuit on a Solder Protoboard (right).</figcaption>
+<figcaption> <h6> Figure 1. The schematic (left) that was used to create our series circuit on a Solder Protoboard (right).</figcaption>
 </figure>
 </p>
 
@@ -43,10 +43,10 @@ alt="A picture of a series circuit">
 <figure>
 <p align="left">
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Parallel%20w%20load.jpg" width="500" height="300"
-alt="A schematic of a series circuit">
+alt="A schematic of a parallel circuit">
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/ParallelCircuit.jpg" width="300" height="300"
-alt="A schematic of a series circuit">
-<figcaption> <h6> Figure 1. A schematic used to illustrate for<br\>Part 1 how we measured the voltage across each resistor.</figcaption>
+alt="A picture of a parallel circuit">
+<figcaption> <h6> Figure 2. The schematic (left) that was used to create a parallel circuit (right) to analyze voltage and current through a load resistor.</figcaption>
 </figure>
 </p>
 
@@ -54,16 +54,15 @@ alt="A schematic of a series circuit">
 
 <figure>
 <p align="left">
-<img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Series.jpg" width="300" height="300"
-alt="A schematic of a series circuit">
-<figcaption> <h6> Figure 1XXX. A schematic used to illustrate for<br\>Part 1 how we measured the voltage across<br\> each resistor.</figcaption>
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Parallel%20no%20load.jpg" width="500" height="300"
+alt="A schematic of a parallel circuit">
+<figcaption> <h6> Figure 3. A schematic of our parallel circuit once we removed the load resistor.</figcaption>
 </figure>
 </p>
 
-
 ## Test Results
 <p align="left">
-<caption> <h6> Table XXX. A table showing that the resistors we used or this lab were<br\>acceptable resistances across each resistor.</caption>
+<caption> <h6> Table 1. A table showing that the resistors we used or this lab were<br\>acceptable resistances across each resistor.</caption>
 </p>
 
 |Resistance| Tolerance| Measure Value| Acceptable|
@@ -78,7 +77,7 @@ alt="A schematic of a series circuit">
 |220 K-Ohm| 5%|218.6 K-Ohm| Yes|
 
 <p align="left">
-<caption> <h6> Table XXX. A Series Circuit Voltage Across Resistors<br\>and Overall Current
+<caption> <h6> Table 2. A Series Circuit Voltage Across Resistors<br\>and Overall Current
 </p>
 
 |Voltage Across..|Volatge|Current|
@@ -88,7 +87,7 @@ alt="A schematic of a series circuit">
 |V<sub>R3</sub>| 6.13 Volts|1.24 mA|
 
 <p align="left">
-<caption> <h6> Table XXX. A Series Circuit Voltage Across <br\>Resistors and Overall Current
+<caption> <h6> Table 3. A Series Circuit Voltage Across <br\>Resistors and Overall Current
 </p>
 
 | | Measured
@@ -97,7 +96,7 @@ alt="A schematic of a series circuit">
 I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 
 <p align="left">
-<caption> <h6> Table XXX. A table of current comparisons
+<caption> <h6> Table 4. A table of current comparisons
 </p>
 
 |Current|Measured Current| Calculated Current
@@ -107,7 +106,7 @@ I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 |I<sub>3</sub> (I<sub>R4</sub>)|0.06 mA| 0.0443 mA
 
 <p align="left">
-<caption> <h6> Table XXX. A table of voltage comparisons
+<caption> <h6> Table 5. A table of voltage comparisons
 </p>
 
 |Voltage|Measured Magnitude| Calculated Voltages
@@ -118,7 +117,7 @@ I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 |V<sub>4</sub> (same as V<sub>5</sub>)| 9.70 Volts|9.683 Volts 
 
 <p align="left">
-<caption> <h6> Table XXX. Thevenin-Norton Equivalents
+<caption> <h6> Table 6. Thevenin-Norton Equivalents
 </p>
 
 ||Calculated
