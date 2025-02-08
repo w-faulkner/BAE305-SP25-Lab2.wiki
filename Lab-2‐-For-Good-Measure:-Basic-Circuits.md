@@ -117,7 +117,7 @@ I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 |V<sub>4</sub> (same as V<sub>5</sub>)| 9.70 Volts|9.683 Volts 
 
 <p align="left">
-<caption> <h6> Table 6. Thevenin-Norton Calculated Equivalents
+<caption> <h6> Table 6. Thevenin and Norton<br\>Calculated Equivalents.
 </p>
 
 ||Calculated
