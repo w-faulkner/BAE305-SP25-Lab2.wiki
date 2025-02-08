@@ -72,9 +72,9 @@ I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 
 |Current|Measured Current| Calculated Current
 |---|---|---|
-|I<sub>1</sub> (I<sub>R1</sub>)|0.51 mA| 
-|I<sub>2</sub> (I<sub>R2</sub>)|0.46 mA| 
-|I<sub>3</sub> (I<sub>R4</sub>)|0.06 mA| 
+|I<sub>1</sub> (I<sub>R1</sub>)|0.51 mA| 0.497 mA
+|I<sub>2</sub> (I<sub>R2</sub>)|0.46 mA| 0.452 mA
+|I<sub>3</sub> (I<sub>R4</sub>)|0.06 mA| 0.0443 mA
 
 <p align="left">
 <caption> <h6> Table XXX. A table of voltage comparisons
@@ -82,10 +82,10 @@ I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 
 |Voltage|Measured Magnitude| Calculated Voltages
 |---|---|---|
-|V<sub>1</sub>|2.325 Volts| 
-|V<sub>2</sub>|3.035 Volts| 
-|V<sub>3</sub>|6.66 Volts|
-|V<sub>4</sub> (same as V<sub>5</sub>)| 9.70 Volts|
+|V<sub>1</sub>|2.325 Volts|2.317 Volts
+|V<sub>2</sub>|3.035 Volts|3.03 Volts
+|V<sub>3</sub>|6.66 Volts|6.653 Volts
+|V<sub>4</sub> (same as V<sub>5</sub>)| 9.70 Volts|9.683 Volts 
 
 <p align="left">
 <caption> <h6> Table XXX. Thevenin-Norton Equivalents
@@ -93,11 +93,11 @@ I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 
 ||Calculated
 |---|---
-|V<sub>TH</sub>|
-|R<sub>TH</sub>|
-|I<sub>N</sub>|
-|V<sub>L</sub>|
-|I<sub>L</sub>| 
+|V<sub>TH</sub>|9.683 Volts
+|R<sub>TH</sub>| 3.764 K-Ohm
+|I<sub>N</sub>| 1.631 mA
+|V<sub>L</sub>| 3.554 Volts
+|I<sub>L</sub>|1.630 mA
 # Discussions
 ### Test 1 Results Discussion
 
