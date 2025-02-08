@@ -77,17 +77,17 @@ alt="A schematic of a parallel circuit">
 |220 K-Ohm| 5%|218.6 K-Ohm| Yes|
 
 <p align="left">
-<caption> <h6> Table 2. A Series Circuit Voltage Across Resistors<br\>and Overall Current
+<caption> <h6> Table 2. The Series Circuit found in Figure 1 Voltages<br\>Across Resistors and Overall Current
 </p>
 
-|Voltage Across..|Volatge|Current|
+|Voltage Across..| Voltage| Current|
 |---|---|---|
 |V<sub>R1</sub>| 1.21 Volts|1.24 mA|
 |V<sub>R2</sub>| 2.67 Volts|1.24 mA|
 |V<sub>R3</sub>| 6.13 Volts|1.24 mA|
 
 <p align="left">
-<caption> <h6> Table 3. A Series Circuit Voltage Across <br\>Resistors and Overall Current
+<caption> <h6> Table 2. The voltage and current measured across<br\>the load resistor (R<sub>5</sub>)
 </p>
 
 | | Measured
