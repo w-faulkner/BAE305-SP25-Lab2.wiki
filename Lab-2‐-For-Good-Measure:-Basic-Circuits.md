@@ -31,6 +31,8 @@
 <p align="left">
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Series.jpg" width="300" height="300"
 alt="A schematic of a series circuit">
+<img src="" width="300" height="300"
+alt="A picture of a series circuit">
 <figcaption> <h6> Figure 1XXX. A schematic used to illustrate for<br\>Part 1 how we measured the voltage across<br\> each resistor.</figcaption>
 </figure>
 </p>
