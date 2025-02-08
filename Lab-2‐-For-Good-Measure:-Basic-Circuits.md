@@ -12,17 +12,21 @@
 * A Soldering station
 * A small piece of solder
 * Solder protoboard
-* Breadboard
+* Prototyping Breadboard
 * Jumper wires
 * Resistors: 1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ
 
 ## Assembly Procedure
 
 ## Test Equipment
-
-
+* Fluke 87 V True RMS Multimeter
+* D.C. Power Supply
 ## Test Procedures
+&nbsp;&nbsp;&nbsp;&nbsp; To start this lab, we measured the resistance of the resistors using the multimeter. We did this for two reasons. We wanted to verify that the resistors are within the tolerance before we use them in the circuits. In addition, also this gave us a more accurate value to use in calculations, which reduced some of the systematic errors in our data. 
 
+&nbsp;&nbsp;&nbsp;&nbsp; The first circuit we built was a series circuit using the solder protoboard. It is important that we were able to solder safely and correctly. We first started with soldering a red wire that would allow us to connect power to the circuit. Then, we soldered the resistors in series, FIGURE XXX. Lastly, we soldered a black wire into the board. The black wire will be where our ground is connected. Next, we set the DC power supply to 10V and connected it to the series circuit that we had created. Our assembled circuit can be found in FIGURE XXXX. We then used the multimeter to measure the voltage drop across each resistor. To measure the voltage drop, we need to position the multimeter in parallel with the resistor. To do this we attached the power to one side of the resistor and ground on the other side. For example, if you reference FIGURE XXX, if we wanted to measure the voltage drop across R1, we would place the positive lead at position 1 and the negative lead at place 2. More explanation about voltage drops can be found in the Series Circuit Discussion section. We did this for each resistor and recorded the data TABLE XXXX. The last thing we did with the series circuit was measure the current. To measure the current, we opened the circuit and placed the multimeter in series with the rest of the circuit FIGURE XXX. Since this is a simple series circuit, the current through all components will not change. More information on this can be found in the Series Circuit Discussion
+
+&nbsp;&nbsp;&nbsp;&nbsp; The second part of the lab required us to build a parallel circuit FIGURE XX. Once we built the circuit on the prototyping breadboard, we connected the DC power supply and set it to 12V. This parallel circuit features a load resistor, R<sub>5</sub>, that we wanted to analyze to get an understanding of how Thevenin and Norton equivalent circuits work. Therefore, we first measured the voltage and current across R5, using the same techniques as in the series circuit, TABLE XX. We then removed R<sub>5</sub> from the circuit figure XX. With the new circuit, we measured the current and voltage through all of the resistors. We recorded the current measurements in TABLE XX and the voltage measurement in TABLE XX. Lastly, we calculated the Thevenin voltage (V<sub>TH</SUB>), resistance (R<sub>TH</sub>, Norton current (I<sub>N</sub>), load voltage (V<sub>L</sub>), and load current (I<sub>L</sub>) using the measured values for the resistors. The results can be found in TABLE XXXX.
 <figure>
 <p align="left">
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab2/blob/main/Series.jpg" width="300" height="300"
