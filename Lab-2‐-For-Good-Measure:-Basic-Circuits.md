@@ -7,8 +7,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp; In this lab, we created a series circuit by soldering a protoboard and a parallel circuit on the breadboard. We measured the voltages and currents in both circuits. The measurements were used to verify Kirchhoff's voltage and current law. Then, we applied Thevenin's Theorems and superposition theorems to the parallel circuit to calculate Thevenin Resistance, Thevenin Voltage, and Norton Current. Lastly, we compared the calculated value to the measured value. This allowed us to verify that the theory of superposition and Thevenin's theorems are valid. 
 
 ## Materials
-* A Digital Multimeter
-* A DC Power supply
 * A Soldering station
 * A small piece of solder
 * Solder protoboard
@@ -127,12 +125,24 @@ I<sub>L</sub> (Current across R<sub>5</sub>/R<sub>L</sub>)| 1.64 mA
 |I<sub>N</sub>| 1.631 mA
 |V<sub>L</sub>| 3.554 Volts
 |I<sub>L</sub>|1.630 mA
+
+<p align="left">
+<caption> <h6> Table 7. Power dissipated and produced by the<br/>parallel circuit with the load resistor removed (Figure 3).
+</p>
+
+|Component| Power
+|---|---
+|R1| 0.00119 W 
+|R2| 0.00140 W
+|R3| 0.00306 W
+|R4| 0.000581 W
+|V1 (see labeled in Figure 1| -0.00612W
 # Discussions
 ### Series Circuit Discussion
 &nbsp;&nbsp;&nbsp;&nbsp; This part of the lab was mainly used to familiarize us with soldering techniques. As previously mentioned in this part we soldered resistors and wires to a breadboard as seen in Figure 1. Using our created circuit we did a quick analysis of the components in the circuit to demonstrate that a series circuit divides voltage throughout resistors but the current is the same throughout the loop. The current being the same makes sense. Since we have a series circuit, the charges can only go along one path, therefore the currents in a circuit must all sum to zero. The voltage on the other hand is divided among components however, when we measured the voltages across the resistors, this is representative of the voltage drop across the resistor. Therefore, similar to current, we can say the sum of all the voltages in a circuit must equal zero. These two phenomena are called Kirchhoff's Laws, specifically Kirchhoff's current law (KCL) and Kirchhoff's voltage law (KVL). We saw this trend happening in our expert. If you combine the voltages we measured across each resistor, you will find we had a total voltage drop of 10.003 Volts. Our D.C. Power Supply was set to 10 Volts, therefore nearly all the voltage we supplied to the circuit was measured with a low amount of error. The results from this part of lab can be seen in Table 2.
 
 ### Analyzing A Parallel Circuit Discussion
-For the last part of this lab, we wanted to analyze a parallel circuit to perform an analysis of the voltages and currents across resistors. In addition, we wanted to get an understanding of how Thevenin and Norton equivalent circuits can be used to simplify a complex circuit into one voltage source and a resistor in series or one current source and a resistor in parallel. As seen in Figure 2, the first part required us to measure the resistance and voltage across the load resistor. These results can be seen in Table 3. Next we we removed the load to create a circuit that looked like the schematic seen in Figure 3. We then did a similar process to the series circuit and measured the current and voltage through each of the remaining resistors. These results can be seen in Table 3 and Table 4, respectively. In this portion, we also calculated the currents and voltages using KCL and Ohm's Law. We noticed a similar trend with this circuit to the series circuit where the voltage was divided among components in series but the current was the same. New for this circuit we learned and proved that for components in parallel, the voltage is not divided among elements, instead the current is divided. This makes sense because there are more paths or ways for the current to travel. Knowing all the currents and voltages across each resistor we also looked at the power each resistor dissipated
+For the last part of this lab, we wanted to analyze a parallel circuit to perform an analysis of the voltages and currents across resistors. In addition, we wanted to get an understanding of how Thevenin and Norton equivalent circuits can be used to simplify a complex circuit into one voltage source and a resistor in series or one current source and a resistor in parallel. As seen in Figure 2, the first part required us to measure the resistance and voltage across the load resistor. These results can be seen in Table 3. Next we we removed the load to create a circuit that looked like the schematic seen in Figure 3. We then did a similar process to the series circuit and measured the current and voltage through each of the remaining resistors. These results can be seen in Table 3 and Table 4, respectively. In this portion, we also calculated the currents and voltages using KCL and Ohm's Law. We noticed a similar trend with this circuit to the series circuit where the voltage was divided among components in series but the current was the same. New for this circuit we learned and proved that for components in parallel, the voltage is not divided among elements, instead the current is divided. This makes sense because there are more paths or ways for the current to travel. Knowing all the currents and voltages across each resistor we also looked at the power each resistor dissipated, when the load resistor is absent from the circuit. We evaluated this using the equation P=I*V. The results can be seen in Table 7. We know power is labeled positive when going from higher to lower potential. Therefore all the resistors produce power and the voltage source would dissipate power. We also know that the power in a circuit should equal the power dissipated from a circuit. That is exactly the case that we see in our experiment.
 
 ## Conclusion 
 &nbsp;&nbsp;&nbsp;&nbsp; In conclusion, this laboratory exercise provided hands-on experience in soldering techniques, constructing and analyzing electrical circuits, and verifying fundamental electrical laws and theorems. By building and measuring both series and parallel circuits, we learned to apply Kirchhoff’s Voltage Law (KVL), Kirchhoff’s Current Law (KCL), Thevenin’s theorem, and superposition theorem. The practical application of these concepts reinforced the knowledge gained in lectures, helping us develop essential skills in circuit analysis and validation. This lab emphasized the importance of accurate measurement and data recording in engineering practices.
